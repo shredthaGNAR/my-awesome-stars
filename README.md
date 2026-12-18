@@ -379,7 +379,7 @@
 - [MatthewCash/firefox-mods](https://github.com/MatthewCash/firefox-mods) - Firefox CSS and JS Mods
 - [minoplhy/filters](https://github.com/minoplhy/filters) - Filters Collection . Update every 8 hours on Releases .  Powered by GitHub Action
 - [sergioahp/transparent-firefox-config](https://github.com/sergioahp/transparent-firefox-config) - 
-- [sp4ce99/classic-tabs-firefox](https://github.com/sp4ce99/classic-tabs-firefox) - 
+- [sp4ce99/classic-tabs-firefox](https://github.com/sp4ce99/classic-tabs-firefox) - Restore the old Firefox tabs style
 - [Ashley-Cause/GlassFox](https://github.com/Ashley-Cause/GlassFox) - Firefox Theme for macOS which makes the browser fully transparent through some questionable styling choices.
 - [Venqul/VenSur](https://github.com/Venqul/VenSur) - 🎨 A Safari-style Firefox theme with a sleek UI experience.
 - [soulhotel/git-userChrome](https://github.com/soulhotel/git-userChrome) - An automation tool for installing userChrome Themes
@@ -691,6 +691,7 @@
 
 ## Go 
 
+- [Wox-launcher/Wox](https://github.com/Wox-launcher/Wox) - A cross-platform launcher that simply works
 - [nikivdev/gitupdate](https://github.com/nikivdev/gitupdate) - Commit and push updated files with file names as commit message
 - [wailsapp/wails](https://github.com/wailsapp/wails) - Create beautiful applications using Go
 - [heartleo/zlib](https://github.com/heartleo/zlib) - A command-line tool for Z-Library. Search, download, send to Kindle and WeRead, and integrate with AI agents.
@@ -1022,6 +1023,7 @@
 
 ## JavaScript 
 
+- [AIgniteLUO/lan-file-share](https://github.com/AIgniteLUO/lan-file-share) - LAN File Share (Raycast/Tinycast extension) with Tinycast runtime fix & Simplified Chinese localization
 - [Xatta-Trone/medium-parser-extension](https://github.com/Xatta-Trone/medium-parser-extension) - Read medium.com and medium based articles using google web cache.
 - [shredthaGNAR/tab-shelf](https://github.com/shredthaGNAR/tab-shelf) - Was Just a  Firefox Extension-Now it is available for Chrome, Edge, Brave all browsers!  Addon Allows for the Saving of Tabs and Sessions With Builtin Native Firefox Syncing, Uses Name Saved Tab Group
 - [bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) - God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. Official site: godseyeview.ai
@@ -1104,10 +1106,12 @@
 - [u-Sir/peek-pop](https://github.com/u-Sir/peek-pop) - Instantly preview links with a simple double-click, without breaking your workflow.
 - [utags/utags](https://github.com/utags/utags) - 🏷️ Allow users to add custom tags to links.
 - [jatinkrmalik/LLMFeeder](https://github.com/jatinkrmalik/LLMFeeder) - Browser extension to convert web pages to clean Markdown and copy to clipboard so you can feed it to your favorite LLM model as context with just 1 click!
+- [tublydownloader/Youtube-Downloader-Extension](https://github.com/tublydownloader/Youtube-Downloader-Extension) - A Chrome extension to download YouTube videos in 4K, convert to MP3, and save YouTube Shorts. https://tubly.download
 - [facebook-adblock/facebook_adblock](https://github.com/facebook-adblock/facebook_adblock) - An open-source Ad Blocker for Facebook™
 - [HASH1da1/Gotanda](https://github.com/HASH1da1/Gotanda) - Gotanda is browser Web Extension for OSINT.
 - [MobileFirstLLC/extension-cli](https://github.com/MobileFirstLLC/extension-cli) - Command line tool for building extensions/add-ons for chromium based browsers.
 - [DenverCoder1/unedit-for-reddit](https://github.com/DenverCoder1/unedit-for-reddit) - Creates a link next to edited and deleted Reddit comments to show the original from before it was edited. The unedited comment gets displayed inline.
+- [tublydownloader/Firefox-YouTube-Downloader](https://github.com/tublydownloader/Firefox-YouTube-Downloader) - Firefox add-on to download YouTube videos and Shorts, and convert to MP3 in one click.
 - [emvaized/emvaized.github.io](https://github.com/emvaized/emvaized.github.io) - Personal page for my projets
 - [emvaized/extend-text-selection-extension](https://github.com/emvaized/extend-text-selection-extension) - This Firefox addon adds a context menu entry to extend current text selection one level up
 - [emvaized/circle-mouse-gestures](https://github.com/emvaized/circle-mouse-gestures) - Chrome and Firefox extension for mouse gestures with visual representation of actions as a circle
@@ -1938,6 +1942,7 @@
 
 ## Kotlin 
 
+- [LeanBitLab/LeanType](https://github.com/LeanBitLab/LeanType) - LeanType is an Open-source keyboard, fork of HeliBoard with additional features and customisation
 - [domob1812/panoramicon](https://github.com/domob1812/panoramicon) - Android app to view spherical panoramics interactively
 - [lukaspieper/Gcam-Services-Provider](https://github.com/lukaspieper/Gcam-Services-Provider) - App faking only the absolute necessary Apis to use Gcam without Play Services
 - [AbhinavXT/debforge](https://github.com/AbhinavXT/debforge) - Android app for your debrid cloud. Stream or download movies and shows from Real-Debrid, TorBox etc. on phone, tablet and Android TV
@@ -1945,7 +1950,7 @@
 - [evilbunny2008/MX3Launcher](https://github.com/evilbunny2008/MX3Launcher) - A minimal Google TV launcher that shows a flat grid of apps and nothing else.
 - [CVasilakis/luncher](https://github.com/CVasilakis/luncher) - A zero-permission, lightweight and customizable Android TV launcher that starts instantly
 - [AKS-Labs/CircleToSearch](https://github.com/AKS-Labs/CircleToSearch) - CircleToSearch with multi search engine support for all android
-- [man15h/tellyscope](https://github.com/man15h/tellyscope) - Debloat your Android TV, install apps, browse and transfer files on it, all from your phone. no root, no PC.
+- [man15h/tellyscope](https://github.com/man15h/tellyscope) - The ultimate Google TV, Android TV and Fire TV companion app. Debloat, cast, sideload apps, transfer files, swap launchers, open a shell. Under 5MB, No root, no PC.
 - [wingedpanther/cleanmytv](https://github.com/wingedpanther/cleanmytv) - Remove ads and bloat from Android TV and Google TV. Free Mac, Windows and Linux app with an ad-free launcher you can set up from your computer or the TV.
 - [NuvioMedia/NuvioTV](https://github.com/NuvioMedia/NuvioTV) - Official Nuvio Android TV Repository
 - [techjarves/Mobile-Harness](https://github.com/techjarves/Mobile-Harness) - Claude Code on Android:  AI-powered mobile coding IDE for Android — chat with a coding agent, run Linux commands, edit files, review diffs, and preview web apps directly from your phone. No root requi
@@ -2202,6 +2207,7 @@
 
 ## Others 
 
+- [crowdere/Awesome-RE-MCP](https://github.com/crowdere/Awesome-RE-MCP) - A curated list of reverse engineering tools with MCP servers
 - [drewocarr/generate-shortcuts-skill](https://github.com/drewocarr/generate-shortcuts-skill) - a little skill that explains the shortcuts plist format to claude
 - [alexi-build/raycast-extensions-skill](https://github.com/alexi-build/raycast-extensions-skill) - 
 - [Nynir/Raycast-InfoSec](https://github.com/Nynir/Raycast-InfoSec) - Raycast resources for InfoSec professionals
@@ -2629,6 +2635,8 @@
 
 ## Python 
 
+- [mrexodia/ida-pro-mcp](https://github.com/mrexodia/ida-pro-mcp) - AI-powered reverse engineering assistant that bridges IDA Pro with language models through MCP.
+- [zinja-coder/apktool-mcp-server](https://github.com/zinja-coder/apktool-mcp-server) - A MCP Server for APK Tool (Part of Android Reverse Engineering MCP Suites)
 - [jejellyroll-fr/fpdb-3](https://github.com/jejellyroll-fr/fpdb-3) - Free, open-source poker tracker and HUD: import hand histories from 26 rooms, real-time HUD, reports, tournament ICM and study tools. Your data stays on your machine. Linux, macOS, Windows.
 - [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) - Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge across AI agents.
 - [mxrch/GHunt](https://github.com/mxrch/GHunt) - 🕵️‍♂️ Offensive Google framework.
@@ -3475,6 +3483,7 @@
 
 ## Swift 
 
+- [alesha-pro/redcast](https://github.com/alesha-pro/redcast) - Redcast — an agent-native, Raycast-style launcher for macOS. Native SwiftUI, real Raycast extensions, your own models and agents. Free and open source.
 - [XInTheDark/TimeScrollApp](https://github.com/XInTheDark/TimeScrollApp) - TimeScroll — Find anything you saw on your Mac
 - [AndreaKevinGuo/LaunchNow](https://github.com/AndreaKevinGuo/LaunchNow) - Alternative Launchpad for MacOS Tahoe & Golden Gate.
 - [finedaybreak/ShortcutsAI](https://github.com/finedaybreak/ShortcutsAI) - ShortcutsAI is a macOS app that streamlines the execution of AI-powered shortcuts directly from the menu bar
